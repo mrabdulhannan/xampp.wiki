@@ -1,3 +1,5 @@
+# 🚧 Error Fixing in XAMPP: MySQL Shutdown Unexpectedly
+
 ### Encountering the dreaded "MySQL shutdown unexpectedly" error in XAMPP can be frustrating, but fear not! Here's a simple solution to get your MySQL database up and running smoothly again:
 
 **Error:**
